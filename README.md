@@ -1,0 +1,1 @@
+# apakah-aman-download-partner
